@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-eager-green: #58cc02;
+    --color-storybook-green: #d7ffb8;
+    --color-spark-blue: #1cb0f6;
+    --color-fresh-leaf: #a5ed6e;
+    --color-night-ink: #000437;
+    --color-paper-white: #ffffff;
+    --color-charcoal: #4b4b4b;
+    --color-pencil-gray: #777777;
+    --color-faded-gray: #afafaf;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #4b4b4b;
+    font-family: 'Nunito', ui-sans-serif, system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+  }
+}
+
+/* Duolingo 3D Sticker Components */
+.btn-duo-primary {
+  background-color: #58cc02;
+  color: #ffffff;
+  font-weight: 800;
+  border-radius: 16px;
+  border-bottom: 4px solid #46a302;
+  transition: all 0.15s ease-out;
+}
+.btn-duo-primary:hover:not(:disabled) {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+.btn-duo-primary:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 1px;
+  margin-top: 3px;
+}
+
+.btn-duo-blue {
+  background-color: #1cb0f6;
+  color: #ffffff;
+  font-weight: 800;
+  border-radius: 16px;
+  border-bottom: 4px solid #1899d6;
+  transition: all 0.15s ease-out;
+}
+.btn-duo-blue:hover:not(:disabled) {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+.btn-duo-blue:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 1px;
+  margin-top: 3px;
+}
+
+.btn-duo-ghost {
+  background-color: #ffffff;
+  color: #1cb0f6;
+  font-weight: 800;
+  border: 2px solid #e5e5e5;
+  border-bottom: 4px solid #e5e5e5;
+  border-radius: 16px;
+  transition: all 0.15s ease-out;
+}
+.btn-duo-ghost:hover:not(:disabled) {
+  background-color: #f7f7f7;
+  border-color: #d1d1d1;
+}
+.btn-duo-ghost:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+.card-duo {
+  background-color: #ffffff;
+  border: 2px solid #e5e5e5;
+  border-bottom: 4px solid #e5e5e5;
+  border-radius: 24px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f7f7f7;
+}
+::-webkit-scrollbar-thumb {
+  background: #afafaf;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #777777;
+}

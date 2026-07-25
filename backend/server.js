@@ -60,7 +60,11 @@ app.use('/api/history', historyRoutes);
 // 7. Error Handling Middleware
 app.use(errorHandler);
 
-// Start Server
-app.listen(PORT, () => {
-  console.log(`🚀 MindSparks API server listening on http://localhost:${PORT}`);
-});
+// Start Server if run directly
+if (process.env.NODE_ENV !== 'production' || !process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`🚀 MindSparks API server listening on http://localhost:${PORT}`);
+  });
+}
+
+module.exports = app;
